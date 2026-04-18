@@ -1,0 +1,16 @@
+﻿ @model SITE.Models.LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+@Html.ValidationSummary()
+<h1>Login</h1>  
+<form method="post" action="">
+    <input type="text" name=" Email" value="@Model?.Email" placeholder="Email" class="form-control" />
+    <br />
+    <input type="password" name="Password" value="@Model?.Password" placeholder="Password" class="form-control"  />
+    <br />
+    <span class="text-danger">@Html.ValidationMessage("Password")</span>
+    <br />
+    <input type="submit" value="login" class="btn btn-success" />
+    <span class="text-danger">@Html.ValidationMessage("Password")</span>
+</form>

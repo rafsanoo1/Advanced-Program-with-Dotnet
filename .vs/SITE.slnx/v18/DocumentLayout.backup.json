@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\views\\login\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\views\\login\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\models\\dashboardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\models\\dashboardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\views\\registration\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\views\\registration\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\models\\registrationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\models\\registrationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|f:\\uni\\4rth year\\2nd sem\\.net\\code files\\site\\site\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{194D3DB1-11AB-3080-C26B-9B8C8190E765}|SITE\\SITE.csproj|solutionrelative:site\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\appsettings.json",
+              "RelativeDocumentMoniker": "SITE\\appsettings.json",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\appsettings.json",
+              "RelativeToolTip": "SITE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-18T17:07:25.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Views\\Login\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "SITE\\Views\\Login\\Dashboard.cshtml",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Views\\Login\\Dashboard.cshtml",
+              "RelativeToolTip": "SITE\\Views\\Login\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T14:55:27.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardModel.cs",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Models\\DashboardModel.cs",
+              "RelativeDocumentMoniker": "SITE\\Models\\DashboardModel.cs",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Models\\DashboardModel.cs",
+              "RelativeToolTip": "SITE\\Models\\DashboardModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:40:57.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "SITE\\Controllers\\LoginController.cs",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "SITE\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwC8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:52:44.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Views\\Registration\\Registration.cshtml",
+              "RelativeDocumentMoniker": "SITE\\Views\\Registration\\Registration.cshtml",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Views\\Registration\\Registration.cshtml",
+              "RelativeToolTip": "SITE\\Views\\Registration\\Registration.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T14:12:22.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "SITE\\Controllers\\RegistrationController.cs",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "SITE\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:11:45.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistrationModel.cs",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Models\\RegistrationModel.cs",
+              "RelativeDocumentMoniker": "SITE\\Models\\RegistrationModel.cs",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Models\\RegistrationModel.cs",
+              "RelativeToolTip": "SITE\\Models\\RegistrationModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:07:01.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "SITE\\Models\\LoginModel.cs",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Models\\LoginModel.cs",
+              "RelativeToolTip": "SITE\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:07:55.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "SITE\\Views\\Login\\Login.cshtml",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "SITE\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T12:53:39.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Program.cs",
+              "RelativeDocumentMoniker": "SITE\\Program.cs",
+              "ToolTip": "F:\\UNi\\4RTH YEAR\\2nd sem\\.net\\code files\\SITE\\SITE\\Program.cs",
+              "RelativeToolTip": "SITE\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:48:59.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
